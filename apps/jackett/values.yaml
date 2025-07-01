@@ -29,38 +29,38 @@ apps:
       repository: lscr.io/linuxserver/jackett
       tag: latest
       pullPolicy: Always
-    gluetun:
-      tag: v3.40.0
-      env:
-        - name: TZ
-          value: America/Chicago
-        - name: UPDATE_PERIOD
-          value: 24h
-        - name: VPN_TYPE
-          value: wireguard
-        # - name: VPN_PORT_FORWARDING
-        #   value: on
-        # - name: VPN_PORT_FORWARDING_UP_COMMAND
-        #   value: /bin/sh -c 'wget -O- --retry-connrefused --post-data "json={\"listen_port\":{{PORTS}}}" http://127.0.0.1:8080/api/v2/app/setPreferences 2>&1'
-        - name: VPN_SERVICE_PROVIDER
-          valueFrom:
-            secretKeyRef:
-              name: arr-gluetun-secret
-              key: vpn_service_provider
-        - name: WIREGUARD_PRIVATE_KEY
-          valueFrom:
-            secretKeyRef:
-              name: arr-gluetun-secret
-              key: wireguard_private_key
-        - name: SERVER_COUNTRIES
-          valueFrom:
-            secretKeyRef:
-              name: arr-gluetun-secret
-              key: server_countries
-        - name: FIREWALL_INPUT_PORTS
-          value: "9117"
-        - name: FIREWALL_OUTBOUND_SUBNETS
-          value: "192.168.0.0/22,192.168.4.0/24,10.42.0.0/16,10.43.0.0/16"
+    # gluetun:
+    #   tag: v3.40.0
+    #   env:
+    #     - name: TZ
+    #       value: America/Chicago
+    #     - name: UPDATE_PERIOD
+    #       value: 24h
+    #     - name: VPN_TYPE
+    #       value: wireguard
+    #     # - name: VPN_PORT_FORWARDING
+    #     #   value: on
+    #     # - name: VPN_PORT_FORWARDING_UP_COMMAND
+    #     #   value: /bin/sh -c 'wget -O- --retry-connrefused --post-data "json={\"listen_port\":{{PORTS}}}" http://127.0.0.1:8080/api/v2/app/setPreferences 2>&1'
+    #     - name: VPN_SERVICE_PROVIDER
+    #       valueFrom:
+    #         secretKeyRef:
+    #           name: arr-gluetun-secret
+    #           key: vpn_service_provider
+    #     - name: WIREGUARD_PRIVATE_KEY
+    #       valueFrom:
+    #         secretKeyRef:
+    #           name: arr-gluetun-secret
+    #           key: wireguard_private_key
+    #     - name: SERVER_COUNTRIES
+    #       valueFrom:
+    #         secretKeyRef:
+    #           name: arr-gluetun-secret
+    #           key: server_countries
+    #     - name: FIREWALL_INPUT_PORTS
+    #       value: "9117"
+    #     - name: FIREWALL_OUTBOUND_SUBNETS
+    #       value: "192.168.0.0/22,192.168.4.0/24,10.42.0.0/16,10.43.0.0/16"
     env:
         - name: TZ
           value: America/Chicago
