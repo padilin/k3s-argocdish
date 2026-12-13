@@ -27,3 +27,8 @@ apps:
         protocol: TCP
         port: 8989
         targetPort: 8989
+    resources:
+      requests:
+        memory: 128Mi
+      limits:
+        memory: 256Mi

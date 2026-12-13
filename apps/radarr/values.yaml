@@ -27,3 +27,8 @@ apps:
         protocol: TCP
         port: 7878
         scheme: HTTP
+    resources:
+      requests:
+        memory: 128Mi
+      limits:
+        memory: 256Mi

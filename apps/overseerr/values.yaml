@@ -26,3 +26,8 @@ apps:
       - name: overseerr-http
         protocol: TCP
         port: 5055
+    resources:
+      requests:
+        memory: 128Mi
+      limits:
+        memory: 256Mi

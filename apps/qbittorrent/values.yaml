@@ -74,3 +74,8 @@ apps:
       - name: bittorrent-udp
         port: 6881
         protocol: UDP
+    resources:
+      requests:
+        memory: 128Mi
+      limits:
+        memory: 256Mi

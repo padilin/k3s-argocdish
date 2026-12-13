@@ -44,3 +44,8 @@ apps:
       - name: plex-http
         protocol: TCP
         port: 32400
+    resources:
+      requests:
+        memory: 256Mi
+      limits:
+        memory: 512Mi

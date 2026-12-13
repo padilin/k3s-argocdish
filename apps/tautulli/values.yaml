@@ -25,3 +25,8 @@ apps:
       - name: tautulli-http
         protocol: TCP
         port: 8181
+    resources:
+      requests:
+        memory: 64Mi
+      limits:
+        memory: 128Mi

@@ -1,7 +1,7 @@
 name: tdarr
 apps:
   - name: tdarr-server
-    enabled: true
+    enabled: false
     root: true
     kind: deployment
     replicaCount: 1
@@ -65,7 +65,7 @@ apps:
         port: 8266
   - name: tdarr-node
     root: true
-    enabled: true
+    enabled: false
     kind: deployment
     replicaCount: 3
     image:
