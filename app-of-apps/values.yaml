@@ -302,7 +302,7 @@ applications:
       server: https://kubernetes.default.svc
       namespace: arr
   - name: tdarr
-    enabled: true
+    enabled: false
     namespace: argocd
     project: arr
     source:
